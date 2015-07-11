@@ -7,7 +7,7 @@
 |                     |                           |        |                                                                                                                                                                                                                                                                  |
 | Allocated By        |   ALLOCATEDBY,A           |   By   | A single [person](#People) who assigned the task. This could be the source of the task, a manager, or an individual responsible party.  New values are added to the overall list through the edit field, so an entry made here is available to other tasks.      
                                                              XML: A single ALLOCATEDBY attribute for the TASK contains a value corresponding to One or more ALLOCATEDBY tags from TODOLIST.                                                                                                                                   |
-| Allocated To        |   PERSON,T                |   To   | \[People\](people) assigned to process the task. This is a multi-check field where the list of available people is specific to the tasklist. New values are added to the overall list through the edit field, so an entry made here is available to other tasks. 
+| Allocated To        |   PERSON,T                |   To   | [People](#People) assigned to process the task. This is a multi-check field where the list of available people is specific to the tasklist. New values are added to the overall list through the edit field, so an entry made here is available to other tasks. 
                                                              XML: One or more PERSON tag is nested within the TASK tag. Each TASK/PERSON tag corresponds to a TODOLIST/PERSON tag.                                                                                                                                            |
 | Category            |   CATEGORY,T              |        | One or more groups or types associated with the task. This could be a department, Personal versus Work, an evaluation like Simple or Complex, a Location, or any other term to allow for filtering and sorting of tasks.                                         
                                                              XML: One or more CATEGORY tag is nested within the TASK tag. Each TASK/PERSON tag corresponds to a TODOLIST/PERSON tag.                                                                                                                                          |
@@ -47,12 +47,12 @@
 |                     |                           |        |                                                                                                                                                                                                                                                                  |
 |                     |                           |        |                                                                                                                                                                                                                                                                  |
 |                     |                           |        |                                                                                                                                                                                                                                                                  |
-<div id="People" name="People">
+<div id="People" name="People"/>
 **People**
-</div>
 
 A field that implies a Person doesn't need to be an individual person. It can be a client name or ID, department, or other entity. Usage is up to you.
 
+<div id="Droplists" name="Droplists"/>
 **Droplists**
 
 There are four fields represented by droplists: Category, Status, Allocated To, Allocated By. Default values can be set in Preferences &gt; Tasks &gt; Defaults &gt; Dynamic Droplists. These values are then available to all tasklists. A checkbox is provided to "Make this list read-only". When Not checked, you can enter a new value in a task and that value is then available to all other tasks in a given list. When checked, you must select a value from the default list. (Some fields allow multi-selection and some are single-select.)
