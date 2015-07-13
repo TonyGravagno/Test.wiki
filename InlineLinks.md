@@ -152,7 +152,7 @@ blah
 
 blah
 
-<span id="#People3" name="#People3"></span>
+<span id="#user-content-People3" name="#user-content-People3"></span>
 
 People3
 
