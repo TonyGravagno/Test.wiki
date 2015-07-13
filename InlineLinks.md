@@ -62,7 +62,7 @@ blah
 
 blah
 
-<span id="#People1"></span>
+<div id="People1" name="People1"/>
 
 People1
 
@@ -108,6 +108,7 @@ blah
 
 blah
 
+<div id="People2" name="People2"/>
 People2
 
 blah
@@ -152,7 +153,7 @@ blah
 
 blah
 
-<span id="#user-content-People3" name="#user-content-People3"></span>
+<div id="People3" name="People3"/>
 
 People3
 
